@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.1
+
+### Changed
+
+- The README says that the hosted MCP server works on every Taskade plan, Free included. The README of 0.2.0 said that the server was part of every paid plan. That was false.
+- The description and the README name Grok Build (formerly Cursor). The client name `cursor` and the config paths do not change.
+- The README shows a banner and an animation at the top.
+- The package has the keywords `ai-agents`, `mcp-server`, `model-context-protocol`, `remote-mcp`, `claude`, and `grok-build`.
+
+The code does not change. The files in `bin/` and `src/` are the same as in 0.2.0.
+
 ## 0.2.0
 
 ### Added
