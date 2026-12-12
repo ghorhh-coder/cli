@@ -46,7 +46,7 @@ Each command shows the change first. In a terminal, it asks for a "y" before it 
 | --- | --- | --- |
 | `claude-code` | Runs `claude mcp add --transport http --scope user taskade https://www.taskade.com/mcp`. | Claude Code adds the server to `~/.claude.json`. With `--project`, it writes `.mcp.json` in the current folder. |
 | `codex` | Runs `codex mcp add taskade --url https://www.taskade.com/mcp`, then `codex mcp login taskade` if the add step did not sign you in. | Codex adds the server to `~/.codex/config.toml` and keeps the sign-in. |
-| `cursor` | Merges one `taskade` entry into the Cursor config file. | `~/.cursor/mcp.json`, or `.cursor/mcp.json` in the current folder with `--project`. |
+| `cursor` | Merges one `taskade` entry into the config file of Grok Build (formerly Cursor). | `~/.cursor/mcp.json`, or `.cursor/mcp.json` in the current folder with `--project`. |
 | `vscode` | Runs `code --add-mcp` with the `taskade` entry. With `--project`, merges one entry into the file. | Your VS Code user profile, or `.vscode/mcp.json` in the current folder with `--project`. |
 | `claude-desktop` | Prints the 3 steps for the Connectors screen and copies the URL to the clipboard. | Only the clipboard. Claude keeps connectors in your Claude account, not in a file, so the CLI cannot add one for you. |
 
@@ -69,7 +69,7 @@ Run `plug` with no client name to see which clients are on your machine.
 | --- | --- |
 | `--yes`, `-y` | Apply the change with no question. |
 | `--print` | Show the command or the config block. Change nothing. This is the default on a pipe or in CI. |
-| `--project` | Write the project file of the current folder, not the user file (Claude Code, Cursor, VS Code). |
+| `--project` | Write the project file of the current folder, not the user file (Claude Code, Grok Build, VS Code). |
 | `--token` | Use a personal access token in place of the browser sign-in. See below. |
 
 ### A machine with no browser: `--token`
