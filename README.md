@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/taskade/cli/main/assets/social-preview.png" alt="Banner for taskade/cli with the line Connect your AI client to Taskade with one command. A terminal card shows npx @taskade/cli plug and npx @taskade/cli doctor. Chips name Claude Code, Codex, VS Code and Claude Desktop." width="640">
+</p>
+
 # @taskade/cli
 
 Connect your AI client to Taskade with one command:
@@ -7,6 +11,10 @@ npx @taskade/cli plug
 ```
 
 The command lists the MCP clients on your machine and the command to run for each. It changes nothing.
+
+<p align="center">
+  <a href="https://www.taskade.com/docs/mcp/hosted-mcp"><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-19-taskade-speaks-mcp-lite.gif" width="520" alt="The Taskade logo at the center. App icons such as Gmail, GitHub, Slack and Discord appear around it one by one."></a>
+</p>
 
 ## Most people need no CLI
 
